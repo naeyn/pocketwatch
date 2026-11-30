@@ -1,6 +1,6 @@
 # Privacy Policy — Pocketwatch
 
-_Last updated: 2026-11-25_
+_Last updated: 2026-11-23_
 
 Pocketwatch is a browser extension that shows CS2 map play and win rates for
 both teams in a Faceit match room. It is unofficial and not affiliated with
@@ -18,10 +18,13 @@ FACEIT.
   player's recent match statistics and lifetime per-map record (games and wins)
   are fetched from Faceit's servers to build the overlay.
 - **The enemy captain's past vetoes.** For "Their captain's drops", the
-  extension reads the veto of each of the last few matches the other team's
-  captain led, and that match's public page, to see which maps they dropped.
-  These reads go to Faceit without your session token or cookies, as an
-  anonymous visitor would make them.
+  extension reads the public page of the other team's captain's recent matches
+  (up to 40) to find the ones they led, and the veto of the last few of those,
+  to see which maps they dropped. While your own veto is open it also reads
+  this match's public veto, which names the captains and the maps still open,
+  and, when your account's Faceit request allowance is used up, this match's
+  public page. These reads go to Faceit without your session token or cookies,
+  as an anonymous visitor would make them.
 - **Leetify public statistics.** For the role pendants and the Leetify
   ratings on the roster hover card, the extension queries the Leetify public API (`api-public.cs-prod.leetify.com`) with the
   public Steam64 game identifiers of the players in the match room to fetch
@@ -144,13 +147,15 @@ offline research scripts, which are not part of the extension. Requests
 to Leetify carry only public Steam64 identifiers (those of the players in the
 match room and, for the session overview, your own) or, on your click, one
 match's demo link; nothing else about you is sent with them. Leetify is a statistics
-provider, not an analytics or advertising service: there is no analytics, telemetry, or advertising in this extension. No data is sold, and nothing is shared with anyone beyond the requests described above.
+provider, not an analytics or advertising service: there is no analytics,
+telemetry, or advertising in this extension. No data is sold, and nothing is
+shared with anyone beyond the requests described above.
 
 ## Chrome Web Store Limited Use
 
 Pocketwatch's use of the information it receives complies with the
 [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use),
-including the Limited Use requirements
+including the Limited Use requirements.
 
 ## Removal
 
